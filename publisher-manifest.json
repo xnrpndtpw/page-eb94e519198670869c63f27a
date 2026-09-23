@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "96a65f39fcae3a6ac67f938c",
+  "owner": "xnrpndtpw",
+  "repo": "page-eb94e519198670869c63f27a",
+  "title": "杜卡迪",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "eb94e519198670869c63f27a",
+      "a": "杜卡迪",
+      "b": "机场官网线路发布页",
+      "entity": "杜卡迪",
+      "brand": "杜卡迪",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3a06d7d432b2ac4caa49af75cc1d8c0b1280000533ea4627cef30fbf57d4847e",
+      "content": {
+        "primary_entity": "杜卡迪",
+        "keyword1": "杜卡迪",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "手机、电脑与路由器都可通过订阅方式接入，选对客户端能少走弯路。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，把节点配置变成每天的顺滑体验。",
+          "AI_CLOSING_TITLE": "让加速融入日常",
+          "AI_DESCRIPTION": "，从轻量使用到多设备团队场景都有对应方案，基础版适合一到三台设备日常浏览，旗舰版为五台设备与高带宽流媒体准备，团队版面向二十台设备的高负载环境。订阅按周期灵活切换，月付与年付均可选，年付方案在总价上更省。客户端覆盖常见手机与电脑系统，配置过程按各端文档导入订阅即可，节点选择与测速在客户端内完成。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，旗舰版每月 300GB，团队版每月 1000GB。轻度浏览选基础版，常看高清视频或玩游戏选旗舰版，多设备共享选团队版。",
+          "AI_FAQ_ANSWER_2": "支持同时在线的设备数因套餐不同。基础版 3 台，旗舰版 5 台，团队版 20 台，按日常需要同时连接的设备数量来选。",
+          "AI_FAQ_ANSWER_3": "月付适合短期体验与灵活调整，年付总价更低且周期稳定。基础版年付 150 元，旗舰版年付 350 元，团队版年付 850 元。",
+          "AI_FAQ_ANSWER_4": "通常导入订阅后即可在客户端内选择节点。不同系统与客户端版本操作位置略有差别，按对应客户端的配置说明完成导入和选点即可。",
+          "AI_FAQ_ANSWER_5": "可以。同一订阅在多种设备类型上分别按客户端配置，具体同时在线数量仍以所购套餐的设备上限为准，超出上限需要升级套餐。",
+          "AI_FAQ_INTRO": "流量、设备数量与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量区别大吗？",
+          "AI_FAQ_QUESTION_2": "一个套餐能同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "月付和年付怎么选？",
+          "AI_FAQ_QUESTION_4": "订阅导入后如何切换节点？",
+          "AI_FAQ_QUESTION_5": "可以在手机和电脑上同时使用吗？",
+          "AI_FAQ_TITLE": "套餐与使用常见疑问",
+          "AI_FEATURES_INTRO": "把套餐选择、设备需求与订阅周期放在一起看，更容易找到合适的档位。",
+          "AI_FEATURES_TITLE": "选套餐前的三点考虑",
+          "AI_FEATURE_TEXT_1": "基础版 3 台设备与 100GB 流量适合日常浏览，旗舰版 5 台设备与 300GB 流量更适合视频与游戏。",
+          "AI_FEATURE_TEXT_2": "每月流量与设备数量决定体验上限，团队版 1000GB 与 20 台设备适合多人共享高负载场景。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付总价更低。基础版年付 150 元、旗舰版年付 350 元、团队版年付 850 元。",
+          "AI_FEATURE_TITLE_1": "按设备与流量匹配",
+          "AI_FEATURE_TITLE_2": "看并发设备上限",
+          "AI_FEATURE_TITLE_3": "订阅周期与成本",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，三步即可投入日常使用。",
+          "AI_GUIDE_TITLE": "订阅配置三步走",
+          "AI_HERO_INTRO": "杜卡迪提供多档海外加速订阅，覆盖手机、电脑与路由器等常见设备。基础版、旗舰版与团队版在流量、设备数量和线路体验上各有侧重，可按预算与使用强度灵活选择，月付与年付均可选。",
+          "AI_HERO_SUBTITLE": "多设备加速订阅方案",
+          "AI_HIGHLIGHT_1": "基础版满足日常浏览与轻度流媒体",
+          "AI_HIGHLIGHT_2": "旗舰版为高带宽视频与游戏优化",
+          "AI_HIGHLIGHT_3": "团队版支持多设备共享与高负载",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数量与线路体验上分层清晰，按日常使用强度选择即可。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据日常设备数量与流量需求，在基础版、旗舰版与团队版之间选择，并确定月付或年付周期。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限与流量额度，确认常用手机、电脑或路由器能覆盖在内。",
+          "AI_STEP_TEXT_3": "按所用客户端的订阅配置文档导入订阅，选择合适节点后即可开始使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "按客户端配置订阅",
+          "AI_VISUAL_TITLE": "杜卡迪加速订阅"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "7txfgb.cn",
+    "host": "7txfgb.cn"
+  },
+  "file_hashes": {
+    "index.html": "1361f40f82d184552ca31dd9ed083be2a153db6bfb87eeca74dcb71be2ef5da5",
+    "sitemap.xml": "87c1a234611178c05df0d0618b6c2242e5dc5ebc4474af92e11ac86b72992eef",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "355763bf4f79163751a3ec0d98ea001af9e7643e7236277041d1b613cd65ac59",
+    "robots.txt": "91c83b8aceaeb3b02e6b75931df16cab14eab04b235a46a55b3e67dc396d3173",
+    "3cfe05ccf91106ea1ebb6c3ff396677e.txt": "56a97f4453390722f0d9dfdef6f25dc599dfd4c537d625e68624468aa128a135"
+  },
+  "revision": "3328f106204884db4533006861d3e5794f14cbc9fe4fc84339e09cfb8f7598a8"
+}
